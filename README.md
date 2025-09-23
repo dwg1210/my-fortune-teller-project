@@ -1,4 +1,4 @@
-# my-fortune-teller-project
+# 지능형 운세 생성 및 보고 서비스 : my-fortune-teller-project
 
 ## 프로젝트 개요
 
